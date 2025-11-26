@@ -1,0 +1,37 @@
+{
+  "name": "dd-kit",
+  "version": "1.0.0",
+  "description": "cc-sddの前段階として、議事録からドメイン知識を自動抽出するツール",
+  "type": "module",
+  "bin": {
+    "dd-kit": "./src/analyzer.ts"
+  },
+  "scripts": {
+    "analyze": "tsx src/analyzer.ts",
+    "dev": "tsx watch src/analyzer.ts",
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "keywords": [
+    "domain-driven-design",
+    "ddd",
+    "specification-driven-development",
+    "cc-sdd",
+    "claude-ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^4.0.13"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
